@@ -1,0 +1,9 @@
+# IDE ve derleme çıktıları
+.idea/
+.gradle/
+build/
+local.properties
+*.iml
+*.jar
+!gradle-wrapper.jar
+.DS_Store

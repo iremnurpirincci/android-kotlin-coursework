@@ -1,7 +1,4 @@
-package com.iremnurpirincci.shoppinglistapp
-
-import androidx.appcompat.app.AppCompatActivity
-import android.os.Bundle
+package com.iremnurpirincci.shoppinglist
 
 open class Item(val name: String, val price: Double)
 
